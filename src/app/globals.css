@@ -1,26 +1,103 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "../styles/tokens.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--color-bg-base);
+  --color-surface: var(--color-bg-surface);
+  --color-sunken: var(--color-bg-sunken);
+  --color-foreground: var(--color-text-primary);
+  --color-copy-secondary: var(--color-text-secondary);
+  --color-copy-muted: var(--color-text-muted);
+  --color-c3-accent-blue: var(--color-accent-blue);
+  --color-c3-accent-lavender: var(--color-accent-lavender);
+  --color-c3-accent-portage: var(--color-accent-portage);
+  --color-c3-accent-tangerine: var(--color-accent-tangerine);
+  --color-c3-glass-fill: var(--color-glass-fill);
+  --color-c3-glass-fill-strong: var(--color-glass-fill-strong);
+  --color-c3-glass-border: var(--color-glass-border);
+  --color-c3-border-subtle: var(--color-border-subtle);
+  --color-c3-border-strong: var(--color-border-strong);
+  --color-c3-shadow-soft: var(--color-shadow-soft);
+  --shadow-c3-glass-1: var(--shadow-glass-1);
+  --shadow-c3-glass-2: var(--shadow-glass-2);
+  --shadow-c3-solid: var(--shadow-solid);
+  --font-sans: var(--font-body);
+  --font-c3-display: var(--font-display);
+  --text-hero: var(--type-hero);
+  --text-hero--line-height: var(--leading-hero);
+  --text-display: var(--type-display);
+  --text-display--line-height: var(--leading-display);
+  --text-h2: var(--type-h2);
+  --text-h2--line-height: var(--leading-h2);
+  --text-h3: var(--type-h3);
+  --text-h3--line-height: var(--leading-h3);
+  --text-title: var(--type-title);
+  --text-title--line-height: var(--leading-title);
+  --text-body-large: var(--font-size-body-l);
+  --text-body-large--line-height: var(--line-height-body);
+  --text-body: var(--font-size-body);
+  --text-body--line-height: var(--line-height-body);
+  --text-label: var(--font-size-label);
+  --text-label--line-height: var(--line-height-body);
+  --spacing-c3-1: var(--space-1);
+  --spacing-c3-2: var(--space-2);
+  --spacing-c3-3: var(--space-3);
+  --spacing-c3-4: var(--space-4);
+  --spacing-c3-6: var(--space-6);
+  --spacing-c3-8: var(--space-8);
+  --spacing-c3-12: var(--space-12);
+  --spacing-c3-16: var(--space-16);
+  --spacing-c3-24: var(--space-24);
+  --spacing-c3-140: var(--space-140);
+  --spacing-c3-section: var(--space-section);
+  --radius-c3-sm: var(--radius-sm);
+  --radius-c3-md: var(--radius-md);
+  --radius-c3-card: var(--radius-card);
+  --radius-c3-lg: var(--radius-lg);
+  --radius-c3-pill: var(--radius-pill);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  color: var(--color-text-on-accent);
+  background: var(--color-accent-lavender);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

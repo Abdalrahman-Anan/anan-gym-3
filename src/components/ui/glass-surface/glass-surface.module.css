@@ -1,0 +1,18 @@
+.surface {
+  border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-card);
+}
+
+.standard {
+  background: var(--color-glass-fill);
+  box-shadow: var(--shadow-glass-1);
+  -webkit-backdrop-filter: blur(var(--blur-glass-1));
+  backdrop-filter: blur(var(--blur-glass-1));
+}
+
+.strong {
+  background: var(--color-glass-fill-strong);
+  box-shadow: var(--shadow-glass-2);
+  -webkit-backdrop-filter: blur(var(--blur-glass-2));
+  backdrop-filter: blur(var(--blur-glass-2));
+}

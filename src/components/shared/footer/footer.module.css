@@ -1,0 +1,292 @@
+.footer {
+  --footer-bg: var(--color-bg-base);
+  --footer-line: var(--color-border-subtle);
+  width: 100%;
+  overflow: hidden;
+  color: var(--color-text-primary);
+  background: var(--footer-bg);
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 800ms cubic-bezier(0.22, 1, 0.36, 1), transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.inner {
+  width: min(calc(100% - 2 * var(--grid-desktop-margin)), 1290px);
+  margin-inline: auto;
+  padding-block: 78px 34px;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) 130px 130px 148px;
+  column-gap: clamp(46px, 7.5vw, 112px);
+  align-items: start;
+  min-height: 145px;
+}
+
+.brandColumn,
+.linkColumn,
+.contactColumn {
+  min-width: 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text-primary);
+  text-decoration: none;
+}
+
+.brandMark {
+  display: block;
+  width: 27px;
+  height: 36px;
+  flex: 0 0 auto;
+  background-color: currentColor;
+  mask: url("/images/shared/anan-sustainability-mono.svg") center / contain no-repeat;
+  -webkit-mask: url("/images/shared/anan-sustainability-mono.svg") center / contain no-repeat;
+}
+
+.wordmark {
+  display: grid;
+  gap: 0;
+  line-height: 1;
+}
+
+.wordmark strong {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+}
+
+.wordmark small {
+  font-family: var(--font-body);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+.description {
+  max-width: 300px;
+  margin: 15px 0 16px;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.socials,
+.linkColumn ul {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.socials {
+  gap: 8px;
+}
+
+.socialItem {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 50%;
+  background: var(--color-bg-surface);
+  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.socialItem:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-accent-blue);
+  background: var(--color-accent-blue-soft);
+}
+
+.socialIcon {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+}
+
+.socialIcon img,
+.backToTopButton img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.darkIcon {
+  display: none !important;
+}
+
+:global([data-theme="dark"]) .lightIcon {
+  display: none !important;
+}
+
+:global([data-theme="dark"]) .darkIcon {
+  display: block !important;
+}
+
+.linkColumn h2,
+.contactColumn h2 {
+  margin: 0 0 14px;
+  color: var(--color-text-secondary);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+}
+
+.linkColumn ul {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.linkColumn a,
+.contactColumn a,
+.contactColumn address span {
+  color: var(--color-text-primary);
+  font-size: 13px;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.linkColumn a:hover,
+.contactColumn a:hover {
+  color: var(--color-accent-blue-display);
+}
+
+.contactColumn address {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-style: normal;
+}
+
+.backToTopRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 22px;
+  margin-bottom: 18px;
+}
+
+.backToTop {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text-primary);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.backToTopButton {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-bg-surface);
+  transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.backToTop:hover .backToTopButton {
+  transform: translateY(-3px);
+  background: var(--color-accent-blue);
+}
+
+.legal {
+  display: flex;
+  min-height: 34px;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--footer-line);
+  color: var(--color-text-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.copyright {
+  margin: 0;
+}
+
+.legalLinks {
+  display: flex;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .footer[dir="rtl"] .legal { flex-direction: row-reverse; }
+}
+
+@media (max-width: 1000px) and (min-width: 768px) {
+  .inner { width: calc(100% - 64px); }
+  .main { grid-template-columns: minmax(220px, 1fr) 110px 110px 138px; column-gap: 32px; }
+  .footer[dir="rtl"] .main { grid-template-columns: minmax(220px, 1fr) 110px 110px 138px; }
+}
+
+@media (max-width: 767px) {
+  .inner {
+    width: calc(100% - 48px);
+    padding-block: 56px 24px;
+  }
+
+  .main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "brand brand"
+      "explore membership-links"
+      "contact contact";
+    gap: 32px 20px;
+  }
+
+  .brandColumn { grid-area: brand; }
+  .linkColumn[data-column="explore"] { grid-area: explore; }
+  .linkColumn[data-column="membership-links"] { grid-area: membership-links; }
+  .contactColumn { grid-area: contact; }
+  .description { max-width: 290px; }
+  .linkColumn h2,
+  .contactColumn h2 { margin-bottom: 12px; }
+  .linkColumn ul,
+  .contactColumn address { gap: 10px; }
+  .socialItem { width: 38px; height: 38px; }
+  .backToTopRow { margin-top: 28px; margin-bottom: 22px; }
+  .legal { align-items: flex-start; flex-direction: column; gap: 12px; padding-top: 18px; }
+  .legalLinks { gap: 18px; }
+
+  .footer[dir="rtl"] .main {
+    grid-template-areas:
+      "brand brand"
+      "contact contact"
+      "membership-links explore";
+  }
+
+  .footer[dir="rtl"] .socials { flex-direction: row-reverse; }
+  .footer[dir="rtl"] .backToTopRow { justify-content: flex-start; }
+  .footer[dir="rtl"] .legal { align-items: flex-start; flex-direction: column; }
+  .footer[dir="rtl"] .legalLinks { flex-direction: row-reverse; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer,
+  .socialItem,
+  .linkColumn a,
+  .contactColumn a,
+  .backToTopButton {
+    transition: none;
+  }
+  .footer { opacity: 1; transform: none; }
+}

@@ -1,0 +1,70 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="660" viewBox="0 0 1440 660" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="C3 Ambient / D / AR / 11/660" clip-path="url(#clip0_0_57)">
+<g id="Orb A" filter="url(#filter0_f_0_57)">
+<circle cx="1123.2" cy="79.2" r="231" fill="#5FB9F1"/>
+</g>
+<g id="Orb B" filter="url(#filter1_f_0_57)">
+<circle cx="172.8" cy="396" r="196.35" fill="#BA84F3"/>
+</g>
+<g id="Orb C" filter="url(#filter2_f_0_57)">
+<circle cx="892.8" cy="561" r="161.7" fill="#90A2F9"/>
+</g>
+<g id="Ribbons" opacity="0.75" clip-path="url(#clip1_0_57)">
+<g id="Vector" filter="url(#filter3_f_0_57)">
+<path d="M-40 231C432 33 792 363 1480 132" stroke-width="2" stroke-linecap="round" stroke="#5FB9F1"/>
+</g>
+<g id="Vector_2" filter="url(#filter4_f_0_57)">
+<path d="M-40 310.2C432 112.2 792 462 1480 231" stroke-width="3" stroke-linecap="round" stroke="#90A2F9"/>
+</g>
+<g id="Vector_3" filter="url(#filter5_f_0_57)">
+<path d="M-40 389.4C432 191.4 792 561 1480 330" stroke-width="4" stroke-linecap="round" stroke="#BA84F3"/>
+</g>
+<g id="Vector_4" filter="url(#filter6_f_0_57)">
+<path d="M-40 468.6C432 270.6 792 660 1480 429" stroke-width="5" stroke-linecap="round" stroke="#5FB9F1"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_57" x="762.84" y="-281.16" width="720.72" height="720.72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="64.68" result="effect1_foregroundBlur_0_57"/>
+</filter>
+<filter id="filter1_f_0_57" x="-133.506" y="89.694" width="612.612" height="612.612" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="54.978" result="effect1_foregroundBlur_0_57"/>
+</filter>
+<filter id="filter2_f_0_57" x="640.548" y="308.748" width="504.504" height="504.504" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="45.276" result="effect1_foregroundBlur_0_57"/>
+</filter>
+<filter id="filter3_f_0_57" x="-42.5003" y="129.5" width="1525" height="104.001" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.75" result="effect1_foregroundBlur_0_57"/>
+</filter>
+<filter id="filter4_f_0_57" x="-43.0004" y="228" width="1526" height="88.3041" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.75" result="effect1_foregroundBlur_0_57"/>
+</filter>
+<filter id="filter5_f_0_57" x="-43.5005" y="325.141" width="1527" height="87.2832" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.75" result="effect1_foregroundBlur_0_57"/>
+</filter>
+<filter id="filter6_f_0_57" x="-44.0006" y="406.342" width="1528" height="102.487" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.75" result="effect1_foregroundBlur_0_57"/>
+</filter>
+<clipPath id="clip0_0_57">
+<rect width="1440" height="660" fill="white"/>
+</clipPath>
+<clipPath id="clip1_0_57">
+<rect width="1440" height="660" fill="white"/>
+</clipPath>
+</defs>
+</svg>
